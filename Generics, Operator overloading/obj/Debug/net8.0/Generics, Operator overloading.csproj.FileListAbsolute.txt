@@ -1,0 +1,15 @@
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.exe
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.deps.json
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.runtimeconfig.json
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.dll
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.pdb
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.GeneratedMSBuildEditorConfig.editorconfig
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.AssemblyInfoInputs.cache
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.AssemblyInfo.cs
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.csproj.CoreCompileInputs.cache
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.sourcelink.json
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.dll
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\refint\Generics, Operator overloading.dll
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.pdb
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.genruntimeconfig.cache
+C:\ckodlar\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\ref\Generics, Operator overloading.dll
